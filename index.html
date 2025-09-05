@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo de Laptops</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>💻 Catálogo de Laptops</h1>
+    <p>Encuentra la laptop perfecta para ti</p>
+
+    <!-- Buscador -->
+    <input type="text" id="buscador" placeholder="🔍 Buscar laptop por nombre o procesador">
+
+    <!-- Filtro (ejemplo RAM) -->
+    <select id="filtro">
+      <option value="todos">Todas</option>
+      <option value="4GB">4GB RAM</option>
+      <option value="8GB">8GB RAM</option>
+      <option value="16GB">16GB RAM</option>
+    </select>
+  </header>
+
+  <main>
+    <div class="catalogo" id="catalogo">
+      <!-- Aquí se cargan las laptops desde script.js -->
+    </div>
+  </main>
+
+  <!-- Botón de WhatsApp -->
+  <a href="https://wa.me/5359195968?text=Hola,%20quiero%20más%20información%20sobre%20una%20laptop" 
+     target="_blank" 
+     class="whatsapp-btn">
+     💬 Contáctame por WhatsApp
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
